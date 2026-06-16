@@ -1,0 +1,38 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Packaging/build outputs
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Native compiled artifacts
+*.so
+*.o
+*.a
+*.dylib
+*.dll
+*.exe
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

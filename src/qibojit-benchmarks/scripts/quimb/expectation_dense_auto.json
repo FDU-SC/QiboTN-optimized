@@ -1,0 +1,6 @@
+{
+  "expectation_enabled": true,
+  "use_mps": false,
+  "pauli_pattern_auto": true,
+  "pauli_pattern_style": "mixed"
+}
